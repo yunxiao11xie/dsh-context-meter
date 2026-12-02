@@ -19,7 +19,7 @@ window.__ModuleLoader__.load({
     // DXuOLW_root in the same dock region is TodoPanel — do NOT target it.
     // Keep every known build's class in the selector so one package serves
     // multiple dsh releases; add the next prefix here when DSH bumps again.
-    const SHIPPED_METER_CLASSES = ['A6Bq1a_root', 'oSKTwq_root'];
+    const SHIPPED_METER_CLASSES = ['A6Bq1a_root', 'oSKTwq_root', '_01Njla_root'];
 
     // Where the plugin puts its own cell: the list slot that already holds the
     // shipped composer controls (attach/permission/plan) and the prompt-chips

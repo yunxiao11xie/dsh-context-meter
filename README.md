@@ -45,11 +45,12 @@ then refresh the page.
 ## Maintenance note
 
 The shipped meter is hard-coded inside the InputBar skeleton and is not a slot
-occupant, so it cannot be moved through configuration. Its wrapper carries the
-CSS-module class `oSKTwq_root` (`ContextMeter.module.css`); the plugin hides
-`[data-composer-dock] .oSKTwq_root`. A DSH upgrade may rename that prefix — search
-the packaged client bundle for `ContextMeter.module.css` and update
-`SHIPPED_METER_CLASS` in `client.js`.
+occupant, so it cannot be moved through configuration. Its wrapper carries a
+CSS-module class named `ContextMeter.module.css` (`A6Bq1a_root`, `oSKTwq_root`
+and `_01Njla_root` across DSH builds); the plugin hides the dock copy of each.
+A DSH upgrade may rename that prefix — search the packaged client bundle for
+`ContextMeter.module.css` and append the new class to
+`SHIPPED_METER_CLASSES` in `client.js`.
 
 ## License
 
